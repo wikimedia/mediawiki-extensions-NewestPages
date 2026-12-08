@@ -1,10 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Nayvik"
+			"Nayvik",
+			"Srf123"
 		]
 	},
 	"newestpages": "ಹೊಚ್ಚಹೊಸ ಪುಟಗಳು",
+	"newestpages-namespace": "ನಾಮವರ್ಗ:",
 	"newestpages-submit": "ಹೋಗು",
 	"newestpages-showredir": "ಪುನರ್ನಿರ್ದೇಶನ ಪುಟಗಳನ್ನು ತೋರಿಸು",
 	"newestpages-hideredir": "ಪುನರ್ನಿರ್ದೇಶನ ಪುಟಗಳನ್ನು ಅಡಗಿಸು"
