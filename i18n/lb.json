@@ -15,6 +15,6 @@
 	"newestpages-ns-header": "'''Op dëser Säit {{PLURAL:$1|steet déi neiste Säit|stinn déi $1 neiste Säiten}} aus dem Nummraum $2.'''",
 	"newestpages-showing": "Weis déi {{PLURAL:$1|neiste Säit|$1 neiste Säiten}}:",
 	"newestpages-submit": "Sichen",
-	"newestpages-showredir": "Weis Redirect-Säiten",
-	"newestpages-hideredir": "Verstopp Redirect-Säiten"
+	"newestpages-showredir": "Viruleedungssäite weisen",
+	"newestpages-hideredir": "Viruleedungssäite verstoppen"
 }
