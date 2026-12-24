@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"newestpages": "سب توں نویں صفحے",
+	"newestpages-desc": "وکی وچ شامل کیتے ڳئے [[Special:NewestPages|آخری X صفحے]] ݙکھیندا ہے",
+	"newestpages-header": "'''ایہ صفحہ وکی تے {{PLURAL:$1|سب توں نواں صفحہ|$1 سب توں نویں صفحے}} درج کریندا ہے۔'''",
+	"newestpages-limitlinks": "$1 تئیں صفحے ݙیکھو",
+	"newestpages-namespace": "ناں اسپیس:",
+	"newestpages-none": "کوئی اندراج کائنی لبھیا۔",
+	"newestpages-ns-header": "'''ایہ صفحہ $2 ناں اسپیس وچ {{PLURAL:$1|سب توں نواں صفحہ|$1 سب توں نویں صفحے}} درج کریندا ہے۔'''",
+	"newestpages-showing": "{{PLURAL:$1|سب توں نواں صفحہ|$1 سب توں نویں صفحے}} درج کریندے پئے ہاں:",
+	"newestpages-submit": "ونڄو",
+	"newestpages-showredir": "ری ڈائریکٹ صفحے ݙیکھو",
+	"newestpages-hideredir": "ری ڈائریکٹ صفحے لکاوو"
+}
